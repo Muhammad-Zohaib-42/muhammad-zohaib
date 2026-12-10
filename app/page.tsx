@@ -279,7 +279,7 @@ const projects = [
         strokeWidth={2}
         strokeLinecap="round"
         strokeLinejoin="round"
-        className="lucide lucide-clipboard-check text-zinc-800"
+        className="lucide lucide-clipboard-check text-zinc-800 dark:text-zinc-50"
         aria-hidden="true"
       >
         <rect width={8} height={4} x={8} y={2} rx={1} ry={1} />
@@ -304,7 +304,7 @@ const projects = [
         strokeWidth={2}
         strokeLinecap="round"
         strokeLinejoin="round"
-        className="lucide lucide-component text-zinc-800"
+        className="lucide lucide-component text-zinc-800 dark:text-zinc-50"
         aria-hidden="true"
       >
         <path d="M15.536 11.293a1 1 0 0 0 0 1.414l2.376 2.377a1 1 0 0 0 1.414 0l2.377-2.377a1 1 0 0 0 0-1.414l-2.377-2.377a1 1 0 0 0-1.414 0z" />
@@ -330,7 +330,7 @@ const projects = [
         strokeWidth={2}
         strokeLinecap="round"
         strokeLinejoin="round"
-        className="lucide lucide-brain text-zinc-800"
+        className="lucide lucide-brain text-zinc-800 dark:text-zinc-50"
         aria-hidden="true"
       >
         <path d="M12 18V5" />
@@ -353,8 +353,9 @@ const projects = [
         width="16px"
         height="16px"
         viewBox="0 0 1024 1024"
-        fill="#000000"
-        className="icon text-zinc-800"
+        fill="none"
+        stroke="currentColor"
+        className="icon text-zinc-800 dark:text-zinc-50"
         version="1.1"
         xmlns="http://www.w3.org/2000/svg"
       >
@@ -399,24 +400,25 @@ const projects = [
         width="16px"
         height="16px"
         viewBox="0 0 24 24"
+        stroke="currentColor"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        className="text-zinc-800"
+        className="text-zinc-800 dark:text-zinc-50"
       >
         <path
           d="M2 12.5001L3.75159 10.9675C4.66286 10.1702 6.03628 10.2159 6.89249 11.0721L11.1822 15.3618C11.8694 16.0491 12.9512 16.1428 13.7464 15.5839L14.0446 15.3744C15.1888 14.5702 16.7369 14.6634 17.7765 15.599L21 18.5001"
-          stroke="#1C274C"
+          stroke="currentColor"
           strokeWidth="1.5"
           strokeLinecap="round"
         />
         <path
           d="M18.562 2.9354L18.9791 2.5183C19.6702 1.82723 20.7906 1.82723 21.4817 2.5183C22.1728 3.20937 22.1728 4.32981 21.4817 5.02087L21.0646 5.43797M18.562 2.9354C18.562 2.9354 18.6142 3.82172 19.3962 4.60378C20.1783 5.38583 21.0646 5.43797 21.0646 5.43797M18.562 2.9354L14.7275 6.76995C14.4677 7.02968 14.3379 7.15954 14.2262 7.30273C14.0945 7.47163 13.9815 7.65439 13.8894 7.84776C13.8112 8.01169 13.7532 8.18591 13.637 8.53437L13.2651 9.65M21.0646 5.43797L17.23 9.27253C16.9703 9.53225 16.8405 9.66211 16.6973 9.7738C16.5284 9.90554 16.3456 10.0185 16.1522 10.1106C15.9883 10.1888 15.8141 10.2468 15.4656 10.363L14.35 10.7349M14.35 10.7349L13.6281 10.9755C13.4567 11.0327 13.2676 10.988 13.1398 10.8602C13.012 10.7324 12.9673 10.5433 13.0245 10.3719L13.2651 9.65M14.35 10.7349L13.2651 9.65"
-          stroke="#1C274C"
+          stroke="currentColor"
           strokeWidth="1.5"
         />
         <path
           d="M22 12C22 16.714 22 19.0711 20.5355 20.5355C19.0711 22 16.714 22 12 22C7.28595 22 4.92893 22 3.46447 20.5355C2 19.0711 2 16.714 2 12C2 10.8717 2 9.87835 2.02008 9M12 2C7.28595 2 4.92893 2 3.46447 3.46447C3.03965 3.88929 2.73806 4.38921 2.52396 5"
-          stroke="#1C274C"
+          stroke="currentColor"
           strokeWidth="1.5"
           strokeLinecap="round"
         />
@@ -434,14 +436,15 @@ const projects = [
         height="16px"
         viewBox="0 0 24 24"
         fill="none"
+        stroke="currentColor"
         xmlns="http://www.w3.org/2000/svg"
-        className="text-zinc-800"
+        className="text-zinc-800 dark:text-zinc-50"
       >
         <path
           fillRule="evenodd"
           clipRule="evenodd"
           d="m20.215 2.387-8.258 10.547-2.704-3.092a1 1 0 1 0-1.506 1.316l3.103 3.548a1.5 1.5 0 0 0 2.31-.063L21.79 3.62a1 1 0 1 0-1.575-1.233zM20 11a1 1 0 0 0-1 1v6.077c0 .459-.021.57-.082.684a.364.364 0 0 1-.157.157c-.113.06-.225.082-.684.082H5.923c-.459 0-.57-.022-.684-.082a.363.363 0 0 1-.157-.157c-.06-.113-.082-.225-.082-.684V5.5a.5.5 0 0 1 .5-.5l8.5.004a1 1 0 1 0 0-2L5.5 3A2.5 2.5 0 0 0 3 5.5v12.577c0 .76.082 1.185.319 1.627.224.419.558.753.977.977.442.237.866.319 1.627.319h12.154c.76 0 1.185-.082 1.627-.319.42-.224.754-.558.978-.977.236-.442.318-.866.318-1.627V12a1 1 0 0 0-1-1z"
-          fill="#000000"
+          fill="none"
         />
       </svg>
     ),
@@ -486,7 +489,6 @@ const socialLinks = [
   },
 ];
 
-
 const personSchema = {
   "@context": "https://schema.org",
   "@type": "Person",
@@ -521,7 +523,7 @@ export default function Home() {
       />
 
       {/* main code */}
-      <main className="w-full max-w-176 mx-auto px-4 md:px-0 text-zinc-800 py-7 md:py-14 space-y-12">
+      <main className="w-full max-w-176 mx-auto px-4 md:px-0 text-zinc-800 dark:text-zinc-50 py-7 md:py-14 space-y-12">
         <section>
           <div className="h-16 w-16 rounded-full relative bg-blue-50 overflow-hidden">
             <Image
@@ -538,7 +540,7 @@ export default function Home() {
             </span>
             !
           </h1>
-          <p className="leading-7 md:leading-8 tracking-wide [word-spacing:4px]">
+          <p className="leading-7 md:leading-8 tracking-wide [word-spacing:4px] dark:text-zinc-200">
             <span className="inline mb-2">
               A full-stack mern developer based in Lahore, Pakistan{" "}
               <PakistanFlag />
@@ -590,7 +592,7 @@ export default function Home() {
             </a>
             <a
               href="mailto:muhammadzohaibranjha42@gmail.com"
-              className="flex items-center gap-1.5 cursor-pointer bg-slate-100 text-zinc-900 px-4 py-2.5 md:py-2 rounded-full text-sm transition-all hover:bg-slate-200 focus:outline-none focus:bg-slate-200"
+              className="flex items-center gap-1.5 cursor-pointer bg-slate-200 text-zinc-900 px-4 py-2.5 md:py-2 rounded-full text-sm transition-all hover:bg-slate-300 focus:outline-none focus:bg-slate-300"
             >
               <Mail size={16} />
               <span className="text-sm">Send email</span>
@@ -599,7 +601,7 @@ export default function Home() {
         </section>
         <section>
           <h2 className="tracking-wider text-[15px] font-semibold">TECH STACK</h2>
-          <p className="mt-2 text-[15px] text-zinc-500">
+          <p className="mt-2 text-[15px] text-zinc-500 dark:text-zinc-400">
             The tech stack I use for my personal and client work :
           </p>
           <div className="flex items-center flex-wrap gap-3 mt-4">
@@ -615,7 +617,7 @@ export default function Home() {
         </section>
         <section>
           <h2 className="tracking-wider text-[15px] font-semibold">PROJECTS</h2>
-          <p className="mt-2 text-[15px] text-zinc-500">
+          <p className="mt-2 text-[15px] text-zinc-500 dark:text-zinc-400">
             These are my personal projects, both past and ongoing :
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-4">
@@ -632,7 +634,7 @@ export default function Home() {
         </section>
         <section>
           <h2 className="tracking-wider text-[15px] font-semibold">FIND ME ON</h2>
-          <p className="mt-2 text-[15px] text-zinc-500">
+          <p className="mt-2 text-[15px] text-zinc-500 dark:text-zinc-400">
             You can find me on the following social platforms :
           </p>
           <div className="flex items-center flex-wrap gap-3 mt-4">

@@ -12,7 +12,7 @@ const ProjectCard = ({ link, svg, title, description }: ProjectCardProps) => {
     <a
       href={link}
       target="_blank"
-      className="ring ring-zinc-100 rounded-md p-3 hover:ring-4 transition relative group focus:border-none focus:outline-none focus:ring-4"
+      className="ring ring-zinc-200 dark:ring-zinc-800 rounded-md p-3 hover:ring-4 transition relative group focus:border-none focus:outline-none focus:ring-4"
     >
       <svg
         xmlns="http://www.w3.org/2000/svg"
@@ -42,10 +42,10 @@ const ProjectCard = ({ link, svg, title, description }: ProjectCardProps) => {
       </svg>
 
       <div className="flex items-center gap-1 mb-1.5">
-        <div className="-mt-1">{svg}</div>
+        <div className="-mt-1 dark:text-zinc-50">{svg}</div>
         <h3>{title}</h3>
       </div>
-      <p className="text-zinc-600 text-sm">{description}</p>
+      <p className="text-zinc-600 dark:text-zinc-300 text-sm">{description}</p>
     </a>
   );
 };
