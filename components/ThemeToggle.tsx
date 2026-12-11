@@ -51,7 +51,7 @@ export default function ThemeToggle() {
       ref={buttonRef}
       onClick={toggleTheme}
       aria-label={`Switch to ${isDark ? "light" : "dark"} mode`}
-      className="absolute right-8 top-5 p-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors"
+      className="fixed right-8 top-5 p-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors"
     >
       {isDark ? (
         <Sun size={20} />
