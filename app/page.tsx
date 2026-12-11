@@ -6,6 +6,7 @@ import { ArrowDownToLine, Mail } from "lucide-react";
 import ProjectCard from "@/components/ProjectCard";
 import ReactIcon from "@/components/ReactIcon";
 import SocialLink from "@/components/SocialLink";
+import ThemeToggle from "@/components/ThemeToggle";
 
 const skills = [
   {
@@ -524,6 +525,7 @@ export default function Home() {
 
       {/* main code */}
       <main className="w-full max-w-176 mx-auto px-4 md:px-0 text-zinc-800 dark:text-zinc-50 py-7 md:py-14 space-y-12">
+        <ThemeToggle />
         <section>
           <div className="h-16 w-16 rounded-full relative bg-blue-50 overflow-hidden">
             <Image
@@ -592,7 +594,7 @@ export default function Home() {
             </a>
             <a
               href="mailto:muhammadzohaibranjha42@gmail.com"
-              className="flex items-center gap-1.5 cursor-pointer bg-slate-200 text-zinc-900 px-4 py-2.5 md:py-2 rounded-full text-sm transition-all hover:bg-slate-300 focus:outline-none focus:bg-slate-300"
+              className="flex items-center gap-1.5 cursor-pointer bg-zinc-200 text-zinc-900 px-4 py-2.5 md:py-2 rounded-full text-sm transition-all hover:bg-zinc-300 focus:outline-none focus:bg-slate-300"
             >
               <Mail size={16} />
               <span className="text-sm">Send email</span>

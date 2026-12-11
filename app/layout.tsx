@@ -50,7 +50,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`h-full antialiased`}
     >
-      <body className={`min-h-full flex flex-col dark:bg-slate-950 dark:text-slate-50 ${poppins.className}`}>{children}</body>
+      <body className={`min-h-full flex flex-col bg-slate-50 dark:bg-slate-950 dark:text-slate-50 ${poppins.className}`}>{children}</body>
     </html>
   );
 }
