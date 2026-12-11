@@ -12,7 +12,7 @@ const ProjectCard = ({ link, svg, title, description }: ProjectCardProps) => {
     <a
       href={link}
       target="_blank"
-      className="ring ring-zinc-200 dark:ring-zinc-800 rounded-md p-3 hover:ring-4 transition relative group focus:border-none focus:outline-none focus:ring-4"
+      className="ring ring-zinc-200 dark:ring-slate-800 rounded-md p-3 hover:ring-4 transition relative group focus:border-none focus:outline-none focus:ring-4"
     >
       <svg
         xmlns="http://www.w3.org/2000/svg"
