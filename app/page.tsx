@@ -649,8 +649,8 @@ export default function Home() {
               />
             ))}
           </div>
-          <div className="pt-20">
-            <p className="text-slate-600 text-center text-sm text-balance">Coded with ❤️ by Muhammad Zohaib. Inspired by <a className="text-[#fca311]" href="https://www.manuarora.in/" target="_blank">Manu Arora</a></p>
+          <div className="pt-22 md:pt-20 md:pb-0 pb-16">
+            <p className="text-slate-600 text-center text-sm text-balance leading-6">Coded with ❤️ by Muhammad Zohaib. Inspired by <a className="text-[#fca311]" href="https://www.manuarora.in/" target="_blank">Manu Arora</a></p>
           </div>
         </section>
         <a
