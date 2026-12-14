@@ -48,7 +48,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`h-full antialiased`}
+      className={`h-full antialiased dark`}
     >
       <body className={`min-h-full flex flex-col bg-slate-50 dark:bg-slate-950 dark:text-slate-50 ${poppins.className}`}>{children}</body>
     </html>

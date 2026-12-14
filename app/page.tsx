@@ -524,7 +524,7 @@ export default function Home() {
       />
 
       {/* main code */}
-      <main className="w-full max-w-176 mx-auto px-4 md:px-0 text-zinc-800 dark:text-zinc-50 py-7 md:py-14 space-y-12">
+      <main className="w-full max-w-176 mx-auto px-4 md:px-0 text-zinc-800 dark:text-zinc-50 pt-7 md:pt-14 space-y-12">
         <ThemeToggle />
         <section>
           <div className="h-16 w-16 rounded-full relative bg-blue-50 overflow-hidden">
@@ -648,6 +648,9 @@ export default function Home() {
                 title={socialLink.title}
               />
             ))}
+          </div>
+          <div className="pt-20">
+            <p className="text-slate-600 text-center text-sm text-balance">Coded with ❤️ by Muhammad Zohaib. Inspired by <a className="text-[#fca311]" href="https://www.manuarora.in/" target="_blank">Manu Arora</a></p>
           </div>
         </section>
         <a
