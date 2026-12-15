@@ -686,15 +686,15 @@ export default function Home() {
           rel="noopener noreferrer"
           aria-label="Chat with me on WhatsApp"
           className="fixed bottom-6 right-6 z-50
-               flex h-14 w-14 items-center
+               flex h-12 w-12 items-center
                justify-center rounded-md
                bg-[#25D366] text-white
                shadow-lg transition-transform
                hover:scale-110"
-        >
+        > 
           <svg
-            width="40px"
-            height="40px"
+            width="33px"
+            height="33px"
             viewBox="0 0 20 20"
             version="1.1"
             xmlns="http://www.w3.org/2000/svg"
