@@ -1,5 +1,6 @@
 import Image from "next/image";
 import zohaib from "../public/zohaib.webp";
+import webDevAchievement from "../public/achievement-webdev.png"
 import PakistanFlag from "@/components/PakistanFlag";
 import SkillBadge from "@/components/SkillBadge";
 import { ArrowDownToLine, Mail } from "lucide-react";
@@ -7,6 +8,7 @@ import ProjectCard from "@/components/ProjectCard";
 import ReactIcon from "@/components/ReactIcon";
 import SocialLink from "@/components/SocialLink";
 import ThemeToggle from "@/components/ThemeToggle";
+import AchievementCard from "@/components/AchievementCard";
 
 const skills = [
   {
@@ -510,6 +512,15 @@ const personSchema = {
   ],
 };
 
+const achievements = [
+  {
+    id: 1,
+    image: webDevAchievement,
+    title: "Web Development Competition",
+    description: "Won a competition during a three month MERN stack web development training program and received a Chromebook as a prize."
+  }
+]
+
 export default function Home() {
   return (
     <>
@@ -635,6 +646,22 @@ export default function Home() {
           </div>
         </section>
         <section>
+          <h2 className="tracking-wider text-[15px] font-semibold">ACHIEVEMENTS</h2>
+          <p className="mt-2 text-[15px] text-zinc-500 dark:text-zinc-400">
+            A few milestones and accomplishments from my journey :
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-4">
+            {achievements.map(({id, image, title, description}) => (
+              <AchievementCard
+                key={id}
+                image={image}
+                title={title}
+                description={description}
+              />
+            ))}
+          </div>
+        </section>
+        <section>
           <h2 className="tracking-wider text-[15px] font-semibold">FIND ME ON</h2>
           <p className="mt-2 text-[15px] text-zinc-500 dark:text-zinc-400">
             You can find me on the following social platforms :
@@ -649,10 +676,10 @@ export default function Home() {
               />
             ))}
           </div>
+        </section>
           <div className="pt-22 md:pt-20 md:pb-0 pb-16">
             <p className="text-slate-600 text-center text-sm text-balance leading-6">Coded with ❤️ by Muhammad Zohaib. Inspired by <a className="text-[#fca311]" href="https://www.manuarora.in/" target="_blank">Manu Arora</a></p>
           </div>
-        </section>
         <a
           href="https://wa.me/923705308459?text=Hi%20Zohaib%2C%20I%20visited%20your%20portfolio."
           target="_blank"
