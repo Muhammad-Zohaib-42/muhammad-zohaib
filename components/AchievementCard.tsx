@@ -1,10 +1,16 @@
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
+
+type achievementCardProps = {
+  image: StaticImageData,
+  title: string,
+  description: string
+}
 
 const AchievementCard = ({
   image,
   title,
   description
-}) => {
+}: achievementCardProps) => {
   return (
     <article className="group overflow-hidden rounded-xl border border-slate-200 transition-colors duration-300 dark:border-slate-800">
 
