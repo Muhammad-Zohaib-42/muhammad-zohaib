@@ -27,7 +27,7 @@ const AchievementCard = ({
       {/* Content */}
       <div className="space-y-2 p-5">
 
-        <h3 className="text-lg font-semibold text-slate-950 dark:text-slate-50">
+        <h3 className="text-lg font-semibold text-slate-950 dark:text-slate-50 truncate">
           {title}
         </h3>
 

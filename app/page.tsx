@@ -9,6 +9,7 @@ import ReactIcon from "@/components/ReactIcon";
 import SocialLink from "@/components/SocialLink";
 import ThemeToggle from "@/components/ThemeToggle";
 import AchievementCard from "@/components/AchievementCard";
+import LearningResources from "@/components/LearningResources";
 
 const skills = [
   {
@@ -516,7 +517,7 @@ const achievements = [
   {
     id: 1,
     image: webDevAchievement,
-    title: "Web Development Competition",
+    title: "Web Dev Competition",
     description: "Won a competition during a three month MERN stack web development training program and received a Chromebook as a prize."
   }
 ]
@@ -535,7 +536,7 @@ export default function Home() {
       />
 
       {/* main code */}
-      <main className="w-full max-w-176 mx-auto px-4 md:px-0 text-zinc-800 dark:text-zinc-50 pt-7 md:pt-14 space-y-12">
+      <main className="w-full max-w-176 mx-auto px-4 md:px-0 text-zinc-800 dark:text-zinc-50 pt-7 md:pt-14 space-y-12 md:space-y-14">
         <ThemeToggle />
         <section>
           <div className="h-16 w-16 rounded-full relative bg-blue-50 overflow-hidden">
@@ -613,11 +614,11 @@ export default function Home() {
           </div>
         </section>
         <section>
-          <h2 className="tracking-wider text-[15px] font-semibold">TECH STACK</h2>
+          <h2 className="tracking-wider text-4 md:text-[15px] font-bold md:font-semibold">TECH STACK</h2>
           <p className="mt-2 text-[15px] text-zinc-500 dark:text-zinc-400">
             The tech stack I use for my personal and client work :
           </p>
-          <div className="flex items-center flex-wrap gap-3 mt-4">
+          <div className="flex items-center flex-wrap gap-3 mt-6">
             {skills.map((skill, i) => (
               <SkillBadge
                 key={i}
@@ -629,11 +630,11 @@ export default function Home() {
           </div>
         </section>
         <section>
-          <h2 className="tracking-wider text-[15px] font-semibold">PROJECTS</h2>
+          <h2 className="tracking-wider text-4 md:text-[15px] font-bold md:font-semibold">PROJECTS</h2>
           <p className="mt-2 text-[15px] text-zinc-500 dark:text-zinc-400">
             These are my personal projects, both past and ongoing :
           </p>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-6">
             {projects.map((project, i) => (
               <ProjectCard
                 key={i}
@@ -646,11 +647,11 @@ export default function Home() {
           </div>
         </section>
         <section>
-          <h2 className="tracking-wider text-[15px] font-semibold">ACHIEVEMENTS</h2>
+          <h2 className="tracking-wider text-4 md:text-[15px] font-bold md:font-semibold">ACHIEVEMENTS</h2>
           <p className="mt-2 text-[15px] text-zinc-500 dark:text-zinc-400">
             A few milestones and accomplishments from my journey :
           </p>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mt-6">
             {achievements.map(({id, image, title, description}) => (
               <AchievementCard
                 key={id}
@@ -661,12 +662,13 @@ export default function Home() {
             ))}
           </div>
         </section>
+        <LearningResources />
         <section>
-          <h2 className="tracking-wider text-[15px] font-semibold">FIND ME ON</h2>
+          <h2 className="tracking-wider text-4 md:text-[15px] font-bold md:font-semibold">FIND ME ON</h2>
           <p className="mt-2 text-[15px] text-zinc-500 dark:text-zinc-400">
             You can find me on the following social platforms :
           </p>
-          <div className="flex items-center flex-wrap gap-3 mt-4">
+          <div className="flex items-center flex-wrap gap-3 mt-6">
             {socialLinks.map((socialLink, i) => (
               <SocialLink
                 key={i}
@@ -677,7 +679,7 @@ export default function Home() {
             ))}
           </div>
         </section>
-          <div className="pt-22 md:pt-20 md:pb-0 pb-16">
+          <div className="pt-6 md:pt-6 md:pb-0 pb-16">
             <p className="text-slate-600 text-center text-sm text-balance leading-6">Coded with ❤️ by Muhammad Zohaib. Inspired by <a className="text-[#fca311]" href="https://www.manuarora.in/" target="_blank">Manu Arora</a></p>
           </div>
         <a

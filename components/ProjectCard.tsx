@@ -45,6 +45,7 @@ const ProjectCard = ({ link, svg, title, description }: ProjectCardProps) => {
         <div className="-mt-1 dark:text-zinc-50">{svg}</div>
         <h3>{title}</h3>
       </div>
+
       <p className="text-zinc-600 dark:text-zinc-300 text-sm">{description}</p>
     </a>
   );
