@@ -16,7 +16,7 @@ const channels = [
     name: "Sheyrians Coding School",
     image: "/sheyrianscodingschool.jpg",
     url: "https://www.youtube.com/@sheyrians",
-  }
+  } 
 ];
 
 export default function LearningResources() {
@@ -47,7 +47,7 @@ export default function LearningResources() {
             </div>
 
             <div className="flex items-center gap-1.5 text-center">
-              <span className="text-sm font-medium text-blue-500 md:text-slate-800 dark:text-slate-200 hover:text-blue-500 dark:hover:text-blue-500">
+              <span className="text-xs md:text-sm font-medium text-slate-800 dark:text-slate-200 hover:text-blue-500 dark:hover:text-blue-500">
                 {channel.name}
               </span>
             </div>
